@@ -16,6 +16,7 @@
 - vscodeに[phpcs](https://marketplace.visualstudio.com/items?itemName=ikappas.phpcs)というエクステンション入れる
 
 - settings.jsonに下記を追加
+
 ```
 "phpcs.standard": "build\\phpcs.xml",  
 "phpcs.executablePath": "C:\\Users\\{$user_name}\\AppData\\Roaming\\Composer\\vendor\\bin\\phpcs",  
