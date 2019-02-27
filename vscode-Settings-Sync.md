@@ -1,0 +1,9 @@
+- [Settings Sync](https://marketplace.visualstudio.com/items?itemName=Shan.code-settings-sync)を利用してgistで設定ファイルを管理
+    - extensions.json
+    - keybindings.json
+    - keybindingsMac.json
+    - locale.json
+    - settings.json
+    - snippets|[lang].json
+    - など
+- [日本語参考URL](https://www.karelie.net/vscode-setting-sync/)
