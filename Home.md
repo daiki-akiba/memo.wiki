@@ -1,1 +1,1 @@
-Welcome to the memo wiki!
+- [phpcs](https://github.com/daiki-akiba/memo/wiki/vscode-phpcs)
