@@ -17,7 +17,7 @@
   - あと割と遅い
 - PHP-CS-Fixer用のルールファイル(.php-cs)が必要。
 - 「phpcs.xml」などのファイルを参照することはできなそう
-  - [vscode-multi-command](https://github.com/ryuta46/vscode-multi-command)で下記コマンドを作成して、「Ctrl+S」押下時に実行するようにしたら割と快適
+  - [vscode-multi-command](https://github.com/ryuta46/vscode-multi-command)で下記コマンドを作成して、phpの場合に「Ctrl+S」押下時に実行するようにしたら割と快適
 
 settings.json
 ```
